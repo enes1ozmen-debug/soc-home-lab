@@ -1,0 +1,20 @@
+title: Multiple Failed Logon Attempts
+id: 8f4b2c91-7d63-4a12-9c51-462500000001
+status: experimental
+description: Detects multiple failed Windows logon attempts (Event ID 4625).
+author: Enes
+date: 2026/12/08
+logsource:
+    product: windows
+    service: security
+detection:
+    selection:
+        EventID: 4625
+    condition: selection
+falsepositives:
+    - Incorrect passwords
+    - User typing errors
+level: low
+tags:
+    - attack.credential_access
+    - attack.t1110
