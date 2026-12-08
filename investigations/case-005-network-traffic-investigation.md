@@ -37,3 +37,32 @@ The investigation will document network traffic observations and distinguish nor
 
 ## Disclaimer
 All analysis will be conducted in a controlled personal lab environment for educational purposes.
+
+## Findings
+
+### DNS Traffic Analysis
+
+- Total captured packets: 10,637
+- DNS packets displayed: 113
+- Local IP address: 192.168.1.4
+- DNS server: 8.8.8.8
+- Protocol: DNS
+
+### Observed DNS Traffic
+
+DNS queries and responses were observed involving domains associated with Microsoft, Google, Baidu, and Microsoft Office services.
+
+A DNS response containing "No such name" was also observed for a localhost-related query.
+
+### Analyst Conclusion
+
+DNS traffic was successfully captured and filtered using Wireshark.
+
+The observed traffic demonstrates normal DNS query and response behavior. No malicious activity was confirmed from this capture alone.
+
+## Skills Practiced
+- Wireshark Packet Capture
+- DNS Traffic Analysis
+- Display Filters
+- Source and Destination IP Identification
+- Network Protocol Analysis
