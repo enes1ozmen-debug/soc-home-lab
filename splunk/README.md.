@@ -1,0 +1,40 @@
+# Splunk SIEM Investigation
+
+## Overview
+This project demonstrates hands-on experience using Splunk Enterprise to investigate Windows Security Events.
+
+## Environment
+- SIEM: Splunk Enterprise
+- Operating System: Windows 11
+- Log Source: Windows Security Logs
+- Event ID: 4625 (Failed Logon)
+
+## Investigation Goals
+- Collect Windows Security Events in Splunk
+- Search for failed authentication attempts
+- Filter events using SPL
+- Analyze authentication activity
+
+## SPL Queries
+
+### 1. Search Failed Logon Events
+```spl
+index=* EventCode=4625
+```
+
+### 2. Count Failed Logon Events
+```spl
+index=* EventCode=4625
+| stats count
+```
+
+### 3. Group Events by Account
+```spl
+index=* EventCode=4625
+| stats count by "Hesap Adı"
+```
+
+### 4. Create an Event Timeline
+```spl
+index=* EventCode=4625
+| table _
