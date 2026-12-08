@@ -30,7 +30,10 @@ The goal is to develop practical skills in security monitoring, log analysis, ne
 | 004 | Brute Force Detection |
 | 005 | Network Traffic Investigation — DNS |
 | 006 | TCP Connection Analysis |
-
+| 004 | Brute Force Detection |
+| 005 | Network Traffic Investigation — DNS |
+| 006 | TCP Connection Analysis |
+| 007 | Suspicious Process Investigation |
 ## Detection Engineering
 
 - Windows Failed Logon Detection
