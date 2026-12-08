@@ -2,44 +2,56 @@
 
 ## Objective
 
-Investigate Windows processes to understand their execution behavior and identify potentially suspicious activity.
+Investigate Windows process creation events and analyze process behavior, parent-child relationships, execution paths, and command-line arguments.
 
 ## Environment
 
 - Operating System: Windows 11
 - Monitoring Tool: Microsoft Sysmon
-- Log Source: Sysmon Operational Event Log
+- Log Source: Sysmon Operational
 - Event ID: 1 — Process Creation
 
 ## Investigation Methodology
 
-1. Review process creation events in Sysmon.
-2. Examine process names and executable paths.
-3. Identify parent-child process relationships.
-4. Review command-line arguments.
-5. Compare observed behavior with expected system activity.
-6. Document unusual findings for further investigation.
+1. Reviewed running processes using PowerShell.
+2. Examined process IDs and parent process IDs.
+3. Reviewed Sysmon Event ID 1 records.
+4. Analyzed executable paths, parent processes, command lines, and user accounts.
+5. Compared observed activity with expected application behavior.
 
-## Key Fields Analyzed
+## Observed Process
 
-| Field | Description |
+| Field | Observed Value |
 |---|---|
-| Image | Executable file path |
-| ParentImage | Parent process path |
-| CommandLine | Process execution command |
-| User | Account that started the process |
-| ProcessId | Process identifier |
-| ParentProcessId | Parent process identifier |
+| Image | `C:\Program Files\Splunk\bin\splunk-optimize.exe` |
+| ParentImage | `C:\Program Files\Splunk\bin\splunkd.exe` |
+| User | `NT SERVICE\Splunkd` |
+| Event ID | 1 |
+| Application | Splunk Enterprise |
+
+## Command Line Analysis
+
+The observed command line included:
+
+- `splunk-optimize`
+- A Splunk metrics index directory
+- `--log-to-splunkd-log`
+
+These arguments are consistent with Splunk index optimization activity.
 
 ## Findings
 
-Investigation results will be added after reviewing actual Sysmon process creation events.
+The process was executed from the Splunk installation directory.
+
+The parent process was `splunkd.exe`, and the execution account was `NT SERVICE\Splunkd`.
+
+The observed process hierarchy and command-line arguments are consistent with expected Splunk maintenance activity.
 
 ## Analyst Conclusion
 
-A process should not be classified as malicious based only on its name or execution path.
+No evidence of malicious activity was identified in the examined process creation event.
 
-Process behavior, parent-child relationships, command-line arguments, and surrounding activity should be considered before determining whether further investigation is required.
+The observed activity appears consistent with legitimate Splunk operations. This conclusion is limited to the event analyzed and does not establish that the entire system is free of threats.
 
 ## Skills Practiced
 
@@ -47,12 +59,9 @@ Process behavior, parent-child relationships, command-line arguments, and surrou
 - Sysmon Event ID 1 Investigation
 - Parent-Child Process Analysis
 - Command-Line Analysis
+- Process Attribution
 - Security Event Documentation
-
-## MITRE ATT&CK
-
-- T1059 — Command and Scripting Interpreter (potentially relevant depending on observed activity)
 
 ## Disclaimer
 
-This investigation is conducted in a controlled personal lab environment for educational purposes.
+This investigation was conducted in a controlled personal lab environment for educational purposes.
