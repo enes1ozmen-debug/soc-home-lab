@@ -51,3 +51,23 @@ However, failed authentication events alone do not confirm an attack. Additional
 
 ## Disclaimer
 This investigation was conducted in a controlled personal lab environment for educational purposes.
+
+## Detection Rule Test Results
+
+### Detection Threshold
+- Time Window: 5 minutes
+- Threshold: 3 failed logons per account
+
+### Observed Results
+- FakeUser: 2 failed attempts per time window
+- senee: 2 failed attempts per time window
+
+### Alert Status
+No alert was generated.
+
+The observed activity did not reach the configured detection threshold.
+
+### Analyst Assessment
+The detection rule behaved as expected during the controlled test.
+
+This test demonstrates how SIEM detection thresholds can help identify repeated authentication failures while avoiding alerts for activity below the configured threshold.
