@@ -2,48 +2,28 @@
 
 **Enes Özmen — Aspiring SOC Analyst | Cybersecurity**
 
-A hands-on cybersecurity portfolio documenting practical experience in Security Operations Center (SOC) workflows, security monitoring, threat detection, and incident investigation.
+Welcome to my cybersecurity portfolio. This repository documents my hands-on SOC analyst learning journey through Windows security monitoring, log analysis, network traffic investigation, threat intelligence, and incident response exercises.
 
-## About Me
+## Technical Focus
 
-I am an aspiring SOC Analyst focused on developing practical cybersecurity skills through hands-on lab exercises and security investigations.
+- Security Operations Center (SOC) fundamentals
+- SIEM monitoring and basic Splunk SPL queries
+- Windows Security Event Logs
+- Microsoft Sysmon
+- Network traffic analysis with Wireshark
+- Threat intelligence and IOC analysis
+- Alert triage and incident documentation
+- MITRE ATT&CK and Sigma fundamentals
 
-My learning journey focuses on:
-
-- Security Information and Event Management (SIEM)
-- Windows Security Event Log Analysis
-- Endpoint Monitoring with Sysmon
-- Network Traffic Analysis with Wireshark
-- Threat Intelligence and IOC Analysis
-- Incident Triage and Documentation
-- MITRE ATT&CK Framework
-
-## Career Objective
-
-Seeking an entry-level SOC Analyst (Tier 1) opportunity where I can apply my technical knowledge, analytical thinking, and continuous learning mindset to security monitoring and incident response operations.
-
-## Lab Environment
-
-- Operating System: Windows 11
-- SIEM: Splunk Enterprise
-- Endpoint Monitoring: Microsoft Sysmon
-- Network Analysis: Wireshark
-- Log Analysis: Windows Event Viewer
-- Detection Framework: Sigma
-- Threat Framework: MITRE ATT&CK
-- 
 ## Tools & Technologies
 
-| Category | Tools |
+| Tool | Purpose |
 |---|---|
-| SIEM | Splunk Enterprise |
-| Endpoint Monitoring | Microsoft Sysmon |
-| Log Analysis | Windows Event Viewer |
-| Network Analysis | Wireshark |
-| Detection Rules | Sigma |
-| Framework | MITRE ATT&CK |
-| Operating System | Windows 11 |
-
+| Splunk Enterprise | Log analysis and SIEM monitoring |
+| Microsoft Sysmon | Endpoint activity monitoring |
+| Windows Event Viewer | Security event investigation |
+| Wireshark | Network traffic analysis |
+| URLhaus | Threat intelligence and IOC research |
 
 ## Investigations
 
@@ -78,56 +58,32 @@ Seeking an entry-level SOC Analyst (Tier 1) opportunity where I can apply my tec
 | 014 | False Positive Analysis |
 | 015 | IOC Analysis Concepts |
 
-## Detection Engineering
-
-- Windows Failed Logon Detection
-- Sigma Rule Development
-- Splunk SPL Queries
-- Authentication Monitoring
-- Failed Logon Threshold Testing
-
-## Incident Response
-
-- Brute Force Response Playbook
-- Initial Alert Triage
-- Investigation and Evidence Collection
-- Containment and Recovery Procedures
-
-## Skills Practiced
-
-- SIEM Operations
-- Windows Event Log Analysis
-- Authentication Monitoring
-- Process Investigation
-- Network Traffic Analysis
-- DNS Analysis
-- TCP Connection Analysis
-- Brute-Force Detection Concepts
-- Basic Detection Engineering
-- Incident Response Documentation
-
-## Project Structure
+## Repository Structure
 
 ```text
 soc-home-lab/
 ├── investigations/
-│   ├── case-001-process-creation.md
-│   ├── case-002-failed-logon.md
-│   ├── case-003-repeated-failed-logons.md
-│   ├── case-004-brute-force-detection.md
-│   ├── case-005-network-traffic-investigation.md
-│   └── case-006-tcp-connection-analysis.md
-├── detection-rules/
-│   ├── README.md
-│   └── failed-logon-threshold.yml
+├── screenshots/
 ├── playbooks/
-│   └── brute-force-response.md
-└── splunk/
-    └── README.md
+└── README.md
 ```
 
-## Disclaimer
+## Learning Objectives
 
-All investigations and testing activities are conducted in a controlled personal lab environment for educational purposes.
+- Develop practical SOC Analyst Tier 1 skills.
+- Improve security event investigation and log analysis.
+- Practice identifying suspicious activity and potential threats.
+- Understand alert triage, incident documentation, and escalation.
+- Build a documented cybersecurity portfolio through practical exercises.
 
----
+## About Me
+
+I am an aspiring SOC Analyst focused on developing practical cybersecurity skills and building a career in Security Operations.
+
+I continuously improve my knowledge through hands-on labs, independent research, and documented investigations.
+
+## Contact & Portfolio
+
+- **GitHub Profile:** https://github.com/enes1ozmen-debug
+- **SOC Home Lab:** https://github.com/enes1ozmen-debug/soc-home-lab
+
