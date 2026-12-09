@@ -1,13 +1,37 @@
-# SOC Home Lab — Enes
+# SOC Home Lab | Cybersecurity Portfolio
 
-A hands-on cybersecurity portfolio focused on Security Operations Center (SOC) analysis, Windows security monitoring, SIEM investigations, network traffic analysis, and detection engineering.
+**Enes Özmen — Aspiring SOC Analyst | Cybersecurity**
 
-## About This Lab
+A hands-on cybersecurity portfolio documenting practical experience in Security Operations Center (SOC) workflows, security monitoring, threat detection, and incident investigation.
 
-This repository documents practical cybersecurity investigations performed in a controlled Windows 11 environment.
+## About Me
 
-The goal is to develop practical skills in security monitoring, log analysis, network traffic analysis, threat detection, and incident investigation.
+I am an aspiring SOC Analyst focused on developing practical cybersecurity skills through hands-on lab exercises and security investigations.
 
+My learning journey focuses on:
+
+- Security Information and Event Management (SIEM)
+- Windows Security Event Log Analysis
+- Endpoint Monitoring with Sysmon
+- Network Traffic Analysis with Wireshark
+- Threat Intelligence and IOC Analysis
+- Incident Triage and Documentation
+- MITRE ATT&CK Framework
+
+## Career Objective
+
+Seeking an entry-level SOC Analyst (Tier 1) opportunity where I can apply my technical knowledge, analytical thinking, and continuous learning mindset to security monitoring and incident response operations.
+
+## Lab Environment
+
+- Operating System: Windows 11
+- SIEM: Splunk Enterprise
+- Endpoint Monitoring: Microsoft Sysmon
+- Network Analysis: Wireshark
+- Log Analysis: Windows Event Viewer
+- Detection Framework: Sigma
+- Threat Framework: MITRE ATT&CK
+- 
 ## Tools & Technologies
 
 | Category | Tools |
